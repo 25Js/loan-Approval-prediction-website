@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Approval Predictor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="hero-bg">
+        <div class="container">
+            <header>
+                <h1><i class="fas fa-calculator"></i> Loan Approval Predictor</h1>
+                <p>Get instant predictions based on your financial details.</p>
+            </header>
+            <div class="main-content">
+                <form id="loanForm" class="form-card">
+                    <div class="form-group">
+                        <label for="income"><i class="fas fa-dollar-sign"></i> Annual Income ($)</label>
+                        <input type="number" id="income" placeholder="e.g., 75000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="creditScore"><i class="fas fa-credit-card"></i> Credit Score</label>
+                        <input type="number" id="creditScore" min="300" max="850" placeholder="e.g., 720" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loanAmount"><i class="fas fa-home"></i> Loan Amount ($)</label>
+                        <input type="number" id="loanAmount" placeholder="e.g., 200000" required>
+                    </div>
+                    <button type="submit" id="submitBtn"><i class="fas fa-search"></i> Predict Approval</button>
+                    <div id="progressBar" class="progress-bar hidden">
+                        <div class="progress-fill"></div>
+                    </div>
+                </form>
+                <aside class="tips-sidebar">
+                    <h3><i class="fas fa-lightbulb"></i> Quick Tips</h3>
+                    <ul>
+                        <li>Higher income and credit scores improve chances.</li>
+                        <li>Keep loan amounts under 50% of your income.</li>
+                        <li>Check your credit report regularly.</li>
+                    </ul>
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=300&h=200&fit=crop&auto=format" alt="Financial planning illustration" class="sidebar-image">
+                </aside>
+            </div>
+            <div id="result" class="result-card hidden">
+                <h2><i class="fas fa-chart-line"></i> Prediction Result</h2>
+                <p id="predictionText"></p>
+                <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=400&h=250&fit=crop&auto=format" alt="Approval celebration" class="result-image">
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
